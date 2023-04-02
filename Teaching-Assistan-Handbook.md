@@ -30,7 +30,7 @@ wget https://raw.githubusercontent.com/Jokeswar/smileycoin-api/master/bin/smly-c
 Before running any commands using CLI, you must set up a few environment variables:
 
 - `SMILEYCOIN_API_KEY` - this is the API key received in step 1
-- `SMILEYCOIN_ENDPOINT` - this is the address of the Smileycoin API (e.g: http://localhost:8000). The official UPB API is found at http://\<TODO>
+- `SMILEYCOIN_ENDPOINT` - this is the address of the Smileycoin API (e.g: http://localhost:8000). The official UPB API is found at http://141.85.224.55.
 
 **Note**: You will find more information on how to run the script by executing `smly-cli.sh --help`.
 
@@ -49,6 +49,8 @@ Example:
 ```
 smly-cli.sh submit gigel.gigescu 10.5
 ```
+
+**Note**: Each time a student is rewarded, a fee of **0.001** SmileyCoins will have to be paid out. This means that you need **1.001** funds in order to reward a student with 1 coin.
 
 # 5. Check funds
 
